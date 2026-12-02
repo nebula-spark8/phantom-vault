@@ -1,2 +1,5 @@
 # phantom-vault
-Lightweight Erlang utilities and helpers (phantom-vault)
+
+Lightweight `Erlang` utilities maintained by @nebula-spark8.
+
+- Focus: Security-adjacent work: parsing untrusted input without panicking.
